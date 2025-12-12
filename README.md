@@ -174,9 +174,10 @@ root = project.layerTreeRoot()
 root.setHasCustomLayerOrder (True)
 order = root.customLayerOrder()
 order.insert(0, order.pop(order.index(station_unique)))
-order.insert(1, order.pop(order.index(lignes)))
-order.insert(2, order.pop(order.index(communes)))
-order.insert(3, order.pop(order.index(osm)))
+order.insert(1, order.pop(order.index(mes_stations)))
+order.insert(2, order.pop(order.index(lignes)))
+order.insert(3, order.pop(order.index(communes)))
+order.insert(4, order.pop(order.index(osm)))
 root.setCustomLayerOrder( order )
 
     
